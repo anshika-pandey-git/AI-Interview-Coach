@@ -1,27 +1,34 @@
 import { useState } from "react";
+import "./Counter.css";
 
-function InterviewSelector() {
-  const [selected, setSelected] = useState("None");
+function Counter() {
+  const [count, setCount] = useState(0);
 
   return (
-    <div>
-      <h2>Choose Interview Type</h2>
+    <section className="counter-section">
+      <h2>Practice Progress</h2>
 
-      <button onClick={() => setSelected("Technical")}>
-        Technical
-      </button>
+      <div className="counter-card">
+        <p className="counter-label">Questions Practiced</p>
 
-      <button onClick={() => setSelected("HR")}>
-        HR
-      </button>
+        <div className="counter-value">{count}</div>
 
-      <button onClick={() => setSelected("Aptitude")}>
-        Aptitude
-      </button>
+        <div className="counter-buttons">
+          <button onClick={() => setCount(count + 1)}>
+            Increase
+          </button>
 
-      <h3>Selected: {selected}</h3>
-    </div>
+          <button onClick={() => setCount(count - 1)}>
+            Decrease
+          </button>
+
+          <button onClick={() => setCount(0)}>
+            Reset
+          </button>
+        </div>
+      </div>
+    </section>
   );
 }
 
-export default InterviewSelector;
+export default Counter;

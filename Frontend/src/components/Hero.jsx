@@ -1,32 +1,32 @@
 import "./Hero.css";
 
 function Hero() {
-    function handleClick() {
-  alert("Welcome to AI Interview Coach!");
+  function handleClick() {
+    alert("Welcome to AI Interview Coach!");
+  }
+
+  return (
+    <section className="hero">
+      <div className="hero-content">
+        <p className="hero-badge">AI-POWERED INTERVIEW PRACTICE</p>
+
+        <h1>AI Interview Coach</h1>
+
+        <p className="hero-subtitle">
+          Ace Your Next Interview with AI
+        </p>
+
+        <p className="hero-description">
+          Practice Technical, HR, and Behavioural Interviews
+          with intelligent AI-powered feedback.
+        </p>
+
+        <button className="hero-button" onClick={handleClick}>
+          Start Interview
+        </button>
+      </div>
+    </section>
+  );
 }
-    return(
-        <div className="container">
-            <h1 className="title"> 
-                AI Interview Coach 
-                 </h1>
 
-            <p className="subtitle">
-            Ace Your Next Interview with AI
-             </p>
-
-             <p className="description">
-             Practice Technical ,HR Behavioural Interviews
-                </p>
-
-            <button 
-            className="button"
-            onClick={handleClick}
-            >
-                Start Interview
-                </button>
-        </div>
-    );
-    
-
-}
 export default Hero;

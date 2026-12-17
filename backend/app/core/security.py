@@ -2,7 +2,8 @@ import os
 
 from fastapi import Depends, HTTPException
 from fastapi.security import HTTPBearer
-from jose import jwt, JWTError
+import jwt
+from jwt.exceptions import InvalidTokenError
 from dotenv import load_dotenv
 from bson import ObjectId
 
@@ -45,7 +46,7 @@ def get_current_user(credentials=Depends(oauth2_scheme)):
 
         return user
 
-    except JWTError:
+    except InvalidTokenError:
         raise HTTPException(
             status_code=401,
             detail="Could not validate credentials"

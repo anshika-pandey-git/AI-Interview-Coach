@@ -1,0 +1,56 @@
+.interview-selector {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.interview-selector h2 {
+  margin-bottom: 10px;
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+.selector-description {
+  margin-bottom: 25px;
+  color: #64748b;
+  font-size: 16px;
+}
+
+.interview-options {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.interview-options button {
+  min-width: 130px;
+  padding: 13px 22px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #1e3a8a;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.interview-options button:hover {
+  border-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+.interview-options button.selected {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.selected-type {
+  margin-top: 25px;
+  color: #475569;
+  font-size: 16px;
+}
+
+.selected-type strong {
+  color: #2563eb;
+}

@@ -1,35 +1,118 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: #f4f7fc;
+.app {
+  width: 100%;
+  overflow-x: hidden;
 }
 
-.container {
+.features-section {
+  padding: 60px 20px 80px;
   text-align: center;
-  padding-top: 100px;
 }
 
-.title {
-  font-size: 48px;
+.features-section h2 {
+  margin-bottom: 35px;
+  font-size: 32px;
   color: #1e3a8a;
 }
 
-.subtitle {
-  font-size: 20px;
-  color: #555;
-  margin: 20px 0;
+.features-grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
 }
 
-.button {
-  background-color: #2563eb;
-  color: white;
-  border: none;
-  padding: 15px 30px;
-  font-size: 18px;
+/* Authentication Pages */
+
+.auth-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.auth-card {
+  width: 420px;
+  max-width: 100%;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1 {
+  margin: 0 0 10px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.auth-card > p {
+  margin: 0 0 25px;
+  text-align: center;
+  color: #64748b;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-card label {
+  margin-bottom: 7px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.auth-card input {
+  margin-bottom: 18px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
   border-radius: 8px;
-  cursor: pointer;
+  font-size: 15px;
+  outline: none;
 }
 
-.button:hover {
-  background-color: #1d4ed8;
+.auth-card input:focus {
+  border-color: #2563eb;
+}
+
+.auth-card button {
+  margin-top: 5px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth-card button:hover {
+  background: #1d4ed8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .features-section {
+    padding: 40px 15px 60px;
+  }
+
+  .features-section h2 {
+    font-size: 26px;
+  }
+
+  .features-grid {
+    gap: 18px;
+  }
+
+  .auth-page {
+    padding: 30px 15px;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
 }

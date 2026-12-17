@@ -1,0 +1,56 @@
+.counter-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.counter-section h2 {
+  margin-bottom: 25px;
+  font-size: 32px;
+  color: #1e3a8a;
+}
+
+.counter-card {
+  width: 360px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.counter-label {
+  margin: 0 0 10px;
+  color: #64748b;
+  font-size: 16px;
+}
+
+.counter-value {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+.counter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.counter-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.counter-buttons button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}

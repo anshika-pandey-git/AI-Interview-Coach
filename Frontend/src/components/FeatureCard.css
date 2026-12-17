@@ -1,19 +1,35 @@
-.card{
-    width:300px;
-    margin:20px auto;
-    padding:20px;
-    border:1px solid #ddd;
-    border-radius:10px;
-    text-align:center;
-
-}
-.icon{
-    font-size:40px;
-}
-.card h2{
-    margin:10px 0;
+.card {
+  width: 300px;
+  min-height: 220px;
+  padding: 30px 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.card p{
-    color:#555;
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 42px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  margin: 10px 0 12px;
+  font-size: 24px;
+  color: #1e3a8a;
+}
+
+.card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
 }

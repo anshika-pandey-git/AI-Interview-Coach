@@ -19,3 +19,54 @@ env/
 # OS Files
 .DS_Store
 Thumbs.db
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Backup files
+*.bak
+*.bak.*
+*.zip
+*.log
+*.tmp
+
+# Testing artifacts
+playwright-report/
+test-results/
+*-error.png
+*-debug.png
+sample_resume.pdf
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Temporary development files
+backend/requirements_before_security_fix.txt
+Frontend/test-production-debug.cjs
+
+
+# Temporary development and diagnostic files
+backend/apply_ai_deadline_fix.py
+Frontend/dashboard-populated-test.png
+
+/backend/test_api.ps1
+/backend/test_gemini.py
